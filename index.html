@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navalha & Co. – Barbearia em Campinas</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══ WHATSAPP FLUTUANTE ═══ -->
+<a href="https://wa.me/5519999990000" class="wa-float" target="_blank" title="Agendar pelo WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <!-- Logo SVG -->
+      <svg class="nav-logo-svg" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="19" cy="19" r="18" stroke="#C9A84C" stroke-width="1.2"/>
+        <path d="M13 26 L19 10 L25 26" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M15 21 L23 21" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="19" cy="10" r="1.5" fill="#C9A84C"/>
+      </svg>
+      <span class="brand-name">Navalha <span class="brand-amp">&</span> Co.</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#diferenciais">Por que nós</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Nossa história</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="nav-link btn-agendar" href="https://wa.me/5519999990000" target="_blank">
+            <i class="bi bi-calendar-check me-1"></i>Agendar
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ HERO ESTÁTICO ═══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content text-center">
+    <p class="hero-eyebrow reveal-hero">— Desde 2003 —</p>
+    <h1 class="hero-title reveal-hero">Navalha <em>&</em> Co.</h1>
+    <p class="hero-slogan reveal-hero">"Tradição na lâmina. Estilo no espelho."</p>
+    <div class="hero-btns d-flex gap-3 justify-content-center flex-wrap reveal-hero">
+      <a href="https://wa.me/5519999990000" class="btn-primary-gold" target="_blank">
+        <i class="bi bi-calendar-check me-2"></i>Agendar agora
+      </a>
+      <a href="#servicos" class="btn-outline-light-custom">
+        Ver serviços <i class="bi bi-arrow-down ms-1"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ═══ DIFERENCIAIS ═══ -->
+<section id="diferenciais" class="sec-diferenciais">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="sec-label">Por que nos escolher</span>
+      <h2 class="sec-title">Mais que um corte.<br>Uma experiência.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 reveal">
+        <div class="dif-card">
+          <div class="dif-icon"><i class="bi bi-scissors"></i></div>
+          <h5>Profissionais experientes</h5>
+          <p>Barbeiros com mais de 10 anos de lâmina. Aqui não tem aprendiz errando na sua cabeça.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal">
+        <div class="dif-card">
+          <div class="dif-icon"><i class="bi bi-shield-check"></i></div>
+          <h5>Ambiente exclusivo</h5>
+          <p>Cadeiras de couro, madeira nobre, whisky na chegada. Você merece um lugar à sua altura.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal">
+        <div class="dif-card">
+          <div class="dif-icon"><i class="bi bi-stars"></i></div>
+          <h5>Produtos premium</h5>
+          <p>Usamos apenas produtos de alta linha. Sua pele e cabelo vão notar a diferença.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal">
+        <div class="dif-card">
+          <div class="dif-icon"><i class="bi bi-phone"></i></div>
+          <h5>Agendamento fácil</h5>
+          <p>Um clique no WhatsApp e pronto. Sem fila, sem espera, sem complicação.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTADOR ═══ -->
+<section class="sec-contador">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3 reveal">
+        <div class="count-num" data-target="21">0</div>
+        <div class="count-lbl">Anos de tradição</div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="count-num" data-target="8">0</div>
+        <div class="count-lbl">Barbeiros especialistas</div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="count-num" data-target="15000">0</div>
+        <div class="count-lbl">Clientes atendidos</div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="count-num" data-target="4.9">0</div>
+        <div class="count-lbl">Avaliação no Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVIÇOS ═══ -->
+<section id="servicos" class="sec-servicos">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="sec-label">O que fazemos</span>
+      <h2 class="sec-title">Nossos serviços</h2>
+      <p class="sec-sub">Cada serviço entregue com precisão e sem enrolação.</p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card">
+          <div class="serv-icon"><i class="bi bi-scissors"></i></div>
+          <div class="serv-body">
+            <h5>Corte Tradicional</h5>
+            <p>Tesoura, pente e anos de experiência. O clássico que nunca sai de moda.</p>
+            <div class="serv-preco">R$ 45</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card">
+          <div class="serv-icon"><i class="bi bi-align-bottom"></i></div>
+          <div class="serv-body">
+            <h5>Barba na Navalha</h5>
+            <p>Toalha quente, navalha afiada, espuma artesanal. A barba que você sempre quis.</p>
+            <div class="serv-preco">R$ 40</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card serv-destaque">
+          <div class="serv-badge">Mais pedido</div>
+          <div class="serv-icon"><i class="bi bi-award"></i></div>
+          <div class="serv-body">
+            <h5>Combo Corte + Barba</h5>
+            <p>O pacote completo. Sai da cadeira transformado. É o nosso carro-chefe.</p>
+            <div class="serv-preco">R$ 75</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card">
+          <div class="serv-icon"><i class="bi bi-bar-chart-steps"></i></div>
+          <div class="serv-body">
+            <h5>Degradê</h5>
+            <p>Do zero ao comprimento certo, com transição perfeita. Moderno e limpo.</p>
+            <div class="serv-preco">R$ 50</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card">
+          <div class="serv-icon"><i class="bi bi-droplet"></i></div>
+          <div class="serv-body">
+            <h5>Hidratação Capilar</h5>
+            <p>Tratamento profundo para quem quer cabelo com saúde e brilho de verdade.</p>
+            <div class="serv-preco">R$ 55</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="serv-card">
+          <div class="serv-icon"><i class="bi bi-eye"></i></div>
+          <div class="serv-body">
+            <h5>Sobrancelha Masculina</h5>
+            <p>Definição precisa, sem exagero. Detalhe que faz toda a diferença no visual.</p>
+            <div class="serv-preco">R$ 25</div>
+          </div>
+          <a href="https://wa.me/5519999990000" class="serv-btn" target="_blank">Agendar <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SOBRE ═══ -->
+<section id="sobre" class="sec-sobre">
+  <div class="row g-0">
+    <div class="col-lg-6 sobre-img"></div>
+    <div class="col-lg-6 sobre-texto reveal">
+      <span class="sec-label">Nossa história</span>
+      <h2 class="sec-title">Vinte anos de lâmina. Uma obsessão por qualidade.</h2>
+      <p>Em 2003, o barbeiro Carlos Mendes abriu as portas de um pequeno espaço no Centro de Campinas com uma ideia simples: fazer o melhor corte da cidade, sem frescura e sem enrolação.</p>
+      <p>Duas décadas depois, a Navalha & Co. se tornou referência. O espaço cresceu, a equipe aumentou — mas a filosofia permanece a mesma: respeito pelo cliente, precisão na execução e um ambiente onde homem de verdade se sente em casa.</p>
+      <p class="mb-0">Aqui não tem papo furado. Tem cadeira de couro, navalha afiada e um corte que fala por si.</p>
+      <div class="sobre-assinatura">
+        <div class="ass-linha"></div>
+        <div>
+          <div class="ass-nome">Carlos Mendes</div>
+          <div class="ass-cargo">Fundador & Barbeiro-chefe</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DEPOIMENTOS ═══ -->
+<section class="sec-depoimentos">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="sec-label" style="color:rgba(201,168,76,.6)">O que dizem por aí</span>
+      <h2 class="sec-title" style="color:#fff">A reputação fala<br>por nós.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="dep-card">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-texto">"Melhor barbearia de Campinas, sem discussão. O combo corte + barba é outro nível. Saí de lá me sentindo um cara diferente."</p>
+          <div class="dep-autor-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Rafael" class="dep-foto">
+            <div>
+              <div class="dep-nome">Rafael Souza</div>
+              <div class="dep-cidade">Campinas, SP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="dep-card dep-destaque">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-texto">"Vou toda semana fazer a barba. O ambiente é diferenciado, a equipe é top e o atendimento é impecável. Não troco por nada."</p>
+          <div class="dep-autor-wrap">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="Bruno" class="dep-foto">
+            <div>
+              <div class="dep-nome">Bruno Almeida</div>
+              <div class="dep-cidade">Campinas, SP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="dep-card">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-texto">"Fui indicado por um amigo e nunca mais fui em outro lugar. O degradê ficou perfeito. Atendimento rápido e sem enrolação."</p>
+          <div class="dep-autor-wrap">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Thiago" class="dep-foto">
+            <div>
+              <div class="dep-nome">Thiago Martins</div>
+              <div class="dep-cidade">Campinas, SP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTATO ═══ -->
+<section id="contato" class="sec-contato">
+  <div class="row g-0">
+    <div class="col-lg-6 contato-info reveal">
+      <span class="sec-label">Venha nos visitar</span>
+      <h2 class="sec-title mb-4">Onde nos<br>encontrar</h2>
+      <div class="info-item">
+        <i class="bi bi-geo-alt-fill info-icon"></i>
+        <div>
+          <span class="info-lbl">Endereço</span>
+          <span class="info-val">Rua Barão de Jaguara, 512 – Centro<br>Campinas, SP – 13010-000</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-clock-fill info-icon"></i>
+        <div>
+          <span class="info-lbl">Horário</span>
+          <span class="info-val">Segunda a sábado: 9h às 20h<br>Domingo: 9h às 14h</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-telephone-fill info-icon"></i>
+        <div>
+          <span class="info-lbl">Telefone</span>
+          <span class="info-val">(19) 99999-0000</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-instagram info-icon"></i>
+        <div>
+          <span class="info-lbl">Instagram</span>
+          <span class="info-val">@navalhaco.campinas</span>
+        </div>
+      </div>
+      <a href="https://wa.me/5519999990000" class="btn-wa mt-4 d-inline-flex" target="_blank">
+        <i class="bi bi-whatsapp me-2"></i>Agendar pelo WhatsApp
+      </a>
+    </div>
+    <div class="col-lg-6 contato-mapa">
+      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=900&q=80" alt="Navalha & Co." class="w-100 h-100" style="object-fit:cover">
+      <div class="mapa-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section class="sec-cta">
+  <div class="cta-bg"></div>
+  <div class="container position-relative text-center reveal">
+    <span class="sec-label" style="color:rgba(201,168,76,.7)">Não deixa pra depois</span>
+    <h2 class="cta-title">Sua melhor versão<br>começa na cadeira.</h2>
+    <p class="cta-sub">Reserve agora pelo WhatsApp. É rápido, simples e sem fila.</p>
+    <a href="https://wa.me/5519999990000" class="btn-primary-gold btn-lg-custom" target="_blank">
+      <i class="bi bi-whatsapp me-2"></i>Agendar agora
+    </a>
+  </div>
+</section>
+
+<!-- ═══ RODAPÉ ═══ -->
+<footer class="rodape">
+  <div class="container">
+    <div class="row align-items-start gy-4">
+
+      <div class="col-lg-4">
+        <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+          <svg width="32" height="32" viewBox="0 0 38 38" fill="none">
+            <circle cx="19" cy="19" r="18" stroke="#C9A84C" stroke-width="1.2"/>
+            <path d="M13 26 L19 10 L25 26" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M15 21 L23 21" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="19" cy="10" r="1.5" fill="#C9A84C"/>
+          </svg>
+          <span class="footer-brand-name">Navalha <span style="color:#C9A84C">&</span> Co.</span>
+        </div>
+        <p class="footer-desc">"Tradição na lâmina. Estilo no espelho."<br>Centro de Campinas, SP.</p>
+      </div>
+
+      <div class="col-lg-4 text-lg-center">
+        <p class="footer-links-title">Links rápidos</p>
+        <div class="d-flex flex-column gap-1 align-items-lg-center">
+          <a href="#diferenciais" class="footer-link">Por que nós</a>
+          <a href="#servicos" class="footer-link">Serviços</a>
+          <a href="#sobre" class="footer-link">Nossa história</a>
+          <a href="#galeria" class="footer-link">Galeria</a>
+          <a href="#contato" class="footer-link">Contato</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 text-lg-end">
+        <p class="footer-links-title">Redes sociais</p>
+        <div class="d-flex gap-3 justify-content-lg-end">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Navalha & Co. Barbearia · Todos os direitos reservados</p>
+      <p class="footer-ficticio"><i class="bi bi-info-circle me-1"></i>Este é um estabelecimento fictício criado exclusivamente para fins de portfólio.</p>
+      <p class="footer-credito">Site desenvolvido por <a href="#">Marco</a> · Portfólio de desenvolvimento web</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
